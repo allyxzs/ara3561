@@ -1,0 +1,33 @@
+{
+ "n": 3561,
+ "name": "Film Photography Light Calculator",
+ "function": "works the light for film frames: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#d97706",
+ "layout": "pilltop",
+ "port": 35610,
+ "defaults": [
+  5.6,
+  250.0,
+  400.0,
+  0.0
+ ],
+ "result": [
+  12.94,
+  2.0,
+  122.5,
+  5.6
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"26\" width=\"92\" height=\"68\" rx=\"6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"8\"/><path d=\"M14 44 H106 M14 76 H106 M34 26 V94 M86 26 V94\" stroke=\"#d97706\" stroke-width=\"5\"/></svg>"
+}
